@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E669797-6B35-4255-AD8E-E22E0C9A13AE}|MyFirstRestAPI_Porject\\StudentApi.csproj|c:\\users\\mahdi\\downloads\\student api project with db\\01 studentapiserver with db\\myfirstrestapi_porject\\controllers\\studentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E669797-6B35-4255-AD8E-E22E0C9A13AE}|MyFirstRestAPI_Porject\\StudentApi.csproj|solutionrelative:myfirstrestapi_porject\\controllers\\studentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C95E9881-B03E-47CD-8E87-842F039B120E}|StudentAPIBusinessLayer\\StudentAPIBusinessLayer.csproj|c:\\users\\mahdi\\downloads\\student api project with db\\01 studentapiserver with db\\studentapibusinesslayer\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C95E9881-B03E-47CD-8E87-842F039B120E}|StudentAPIBusinessLayer\\StudentAPIBusinessLayer.csproj|solutionrelative:studentapibusinesslayer\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C32041E-63E2-4353-9A8E-C690B6436229}|StudentDataAccessLayer\\StudentDataAccessLayer.csproj|c:\\users\\mahdi\\downloads\\student api project with db\\01 studentapiserver with db\\studentdataaccesslayer\\studentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C32041E-63E2-4353-9A8E-C690B6436229}|StudentDataAccessLayer\\StudentDataAccessLayer.csproj|solutionrelative:studentdataaccesslayer\\studentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentData.cs",
+              "DocumentMoniker": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\StudentDataAccessLayer\\StudentData.cs",
+              "RelativeDocumentMoniker": "StudentDataAccessLayer\\StudentData.cs",
+              "ToolTip": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\StudentDataAccessLayer\\StudentData.cs",
+              "RelativeToolTip": "StudentDataAccessLayer\\StudentData.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAYwNcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:46:39.448Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\StudentAPIBusinessLayer\\Student.cs",
+              "RelativeDocumentMoniker": "StudentAPIBusinessLayer\\Student.cs",
+              "ToolTip": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\StudentAPIBusinessLayer\\Student.cs",
+              "RelativeToolTip": "StudentAPIBusinessLayer\\Student.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAYwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:43:48.153Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\MyFirstRestAPI_Porject\\Controllers\\StudentAPIController.cs",
+              "RelativeDocumentMoniker": "MyFirstRestAPI_Porject\\Controllers\\StudentAPIController.cs",
+              "ToolTip": "C:\\Users\\mahdi\\Downloads\\Student API Project With DB\\01 StudentAPIServer with DB\\MyFirstRestAPI_Porject\\Controllers\\StudentAPIController.cs",
+              "RelativeToolTip": "MyFirstRestAPI_Porject\\Controllers\\StudentAPIController.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAYwLMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:48:27.254Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 24,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
